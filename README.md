@@ -95,11 +95,16 @@ This folder contains notebooks on setting up MCP servers, clients both locally a
 <br>
 
 ## Section 	12: *[LLM and automation workflow](https://github.com/daywatch/LLM_and_ChatGPT/tree/main/8n8)*
-LLM and automation tools finally meet! This section includes flows on using LLM and automation nodes on 8n8
+LLM and automation tools finally meet! This section includes flows on using LLM and automation nodes on *8n8*
+<br>
+
+## Section 	13: *[AWS Generative AI professional certificate notes](https://docs.google.com/document/d/15a7Yf_yBbceG8luCxnaMQoCQx-JdfTiJq4L6da9TeiE/edit?usp=sharing)*
+Notes on GenAI certificate prep
+
 <br>
 
 ### other resources
-- A sample of my [reserach links](https://docs.google.com/document/d/1v62l0hC4MBPpnCHBsVGJ8Tr3KzCCpMx23fIqmA8hTak/edit?usp=sharing) on LLM topics working as an Applied Scientist (NLP) at Arkestro, including model update, prompt engineering, practice on fine-tuning and alignment, literatures, and downstream tasks and so on
+- An earlier sample of my [reserach links](https://docs.google.com/document/d/1v62l0hC4MBPpnCHBsVGJ8Tr3KzCCpMx23fIqmA8hTak/edit?usp=sharing) on LLM topics working as an Applied Scientist (NLP) at Arkestro, including model update, prompt engineering, practice on fine-tuning and alignment, literatures, and downstream tasks and so on
 - [Fine-tuning huggingface LLMs on AWS SageMaker](https://github.com/huggingface/notebooks/blob/main/sagemaker/01_getting_started_pytorch/sagemaker-notebook.ipynb)
 - [Fine_tuning huggingface LLMs within azureML](https://balabala76.medium.com/azure-machine-learning-fine-tuning-large-language-models-q-a-and-summarization-comparing-various-2cb8b9a1681)
 <br>
