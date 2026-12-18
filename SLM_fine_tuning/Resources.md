@@ -42,5 +42,5 @@ Groq [https://console.groq.com/docs/quickstart](https://console.groq.com/docs/qu
 Perplexity [https://docs.perplexity.ai/guides/pricing](https://docs.perplexity.ai/guides/pricing)  
 Novita [https://novita.ai/user/login?\&redirect=/model-api/pricing?\&utm\_source=model-api-pricing--Header\_Login\_Button](https://novita.ai/user/login?&redirect=/model-api/pricing?&utm_source=model-api-pricing--Header_Login_Button)  
 GLHF  [https://glhf.chat/chat/create](https://glhf.chat/chat/create)  
-Free LLM APIs [https://github.com/cheahjs/free-llm-api-resources?tab=readme-ov-file](https://github.com/cheahjs/free-llm-api-resources?tab=readme-ov-file)
+Free LLM APIs [https://github.com/mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis)
 
